@@ -1,0 +1,81 @@
+@import 'highlight.js/styles/atom-one-dark.css';
+
+:root {
+  /* Light Theme Variables */
+  --bg-color: #fdfaf6;
+  --surface-color: #ffffff;
+  --border-color: #e8ded3;
+  --text-main: #4a3c31;
+  --text-muted: #8a7c70;
+  --accent-color: #d87c4b;
+  --accent-hover: #bd683a;
+  --danger-color: #d9534f;
+  --danger-hover: #c9302c;
+  --header-bg: #f5eedf;
+  --scrollbar-thumb: #d9c8b8;
+  --scrollbar-track: #f2e9de;
+  
+  --shadow-sm: 0 1px 2px 0 rgb(74 60 49 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(74 60 49 / 0.1), 0 2px 4px -2px rgb(74 60 49 / 0.1);
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+}
+
+[data-theme='dark'] {
+  /* Dark Theme Variables */
+  --bg-color: #2b2623;
+  --surface-color: #362e2a;
+  --border-color: #574c45;
+  --text-main: #f0eadc;
+  --text-muted: #a89a8e;
+  --accent-color: #e08c60;
+  --accent-hover: #efa886;
+  --header-bg: #221e1a;
+  --scrollbar-thumb: #574c45;
+  --scrollbar-track: #2b2623;
+  
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow: hidden; /* App handles its own scrolling */
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Utility Classes */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  color: inherit;
+}

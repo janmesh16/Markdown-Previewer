@@ -1,0 +1,149 @@
+.preview-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  height: 100%;
+}
+
+.preview-header {
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--header-bg);
+  display: flex;
+  align-items: center;
+  height: 3rem; /* match toolbar height roughly */
+}
+
+.preview-content {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+  line-height: 1.6;
+  font-size: 1rem;
+  color: var(--text-main);
+  background-color: var(--bg-color);
+}
+
+/* Markdown Styles */
+.preview-content h1,
+.preview-content h2,
+.preview-content h3,
+.preview-content h4,
+.preview-content h5,
+.preview-content h6 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.preview-content h1 { font-size: 2em; border-bottom: 1px solid var(--border-color); padding-bottom: 0.3em; }
+.preview-content h2 { font-size: 1.5em; border-bottom: 1px solid var(--border-color); padding-bottom: 0.3em; }
+.preview-content h3 { font-size: 1.25em; }
+
+.preview-content p {
+  margin-top: 0;
+  margin-bottom: 1em;
+}
+
+.preview-content a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+.preview-content a:hover {
+  text-decoration: underline;
+}
+
+.preview-content strong {
+  font-weight: 600;
+}
+
+.preview-content blockquote {
+  padding: 0 1em;
+  color: var(--text-muted);
+  border-left: 0.25em solid var(--border-color);
+  margin: 0 0 1em 0;
+}
+
+.preview-content ul,
+.preview-content ol {
+  margin-top: 0;
+  margin-bottom: 1em;
+  padding-left: 2em;
+}
+
+.preview-content li {
+  margin-top: 0.25em;
+}
+
+.preview-content code {
+  padding: 0.2em 0.4em;
+  margin: 0;
+  font-size: 85%;
+  background-color: rgba(110, 118, 129, 0.1);
+  border-radius: 6px;
+  font-family: 'Fira Code', monospace;
+}
+
+.preview-content pre {
+  margin-top: 0;
+  margin-bottom: 1em;
+  padding: 1rem;
+  overflow: auto;
+  font-size: 85%;
+  line-height: 1.45;
+  background-color: #282c34; /* Atom one dark bg roughly */
+  border-radius: 6px;
+}
+
+.preview-content pre code {
+  padding: 0;
+  margin: 0;
+  font-size: 100%;
+  word-break: normal;
+  white-space: pre;
+  background: transparent;
+  border: 0;
+}
+
+.preview-content img {
+  max-width: 100%;
+  box-sizing: content-box;
+  background-color: var(--bg-color);
+}
+
+.preview-content hr {
+  height: 0.25em;
+  padding: 0;
+  margin: 24px 0;
+  background-color: var(--border-color);
+  border: 0;
+}
+
+.preview-content table {
+  border-spacing: 0;
+  border-collapse: collapse;
+  margin-top: 0;
+  margin-bottom: 16px;
+  width: max-content;
+  max-width: 100%;
+  overflow: auto;
+}
+
+.preview-content table th,
+.preview-content table td {
+  padding: 6px 13px;
+  border: 1px solid var(--border-color);
+}
+
+.preview-content table tr {
+  background-color: var(--bg-color);
+  border-top: 1px solid var(--border-color);
+}
+
+.preview-content table tr:nth-child(2n) {
+  background-color: var(--surface-color);
+}
